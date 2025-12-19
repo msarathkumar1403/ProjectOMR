@@ -1,0 +1,742 @@
+2025-12-13 11:40:44 INFO  com.omrbranch.utility.BaseClass - Config.properties loaded successfully from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\src\test\resources\config\Config.properties
+2025-12-13 11:40:44 INFO  com.omrbranch.runner.TestRunnerClass - Cucumber execution completed. Generating JVM report from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json
+2025-12-13 11:40:44 INFO  com.omrbranch.report.Reporting - Starting JVM Report Generation...
+2025-12-13 11:40:44 INFO  com.omrbranch.report.Reporting - Created report directory: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251213_114044
+2025-12-13 11:40:44 INFO  com.omrbranch.report.Reporting - Generating JVM report for JSON file(s): [C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json]
+2025-12-13 11:40:46 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-13 11:40:46 INFO  com.omrbranch.report.Reporting - JVM Report Generated Successfully!
+2025-12-13 11:40:46 INFO  com.omrbranch.report.Reporting - Location : C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251213_114044
+2025-12-13 11:40:46 INFO  com.omrbranch.report.Reporting - Project  : OMR Branch Hotel Automation
+2025-12-13 11:40:46 INFO  com.omrbranch.report.Reporting - Author   : Sarath_Kumar
+2025-12-13 11:40:46 INFO  com.omrbranch.report.Reporting - Env      : QA
+2025-12-13 11:40:46 INFO  com.omrbranch.report.Reporting - Time     : 20251213_114044
+2025-12-13 11:40:46 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-13 11:40:46 INFO  com.omrbranch.runner.TestRunnerClass - JVM report generated successfully.
+2025-12-13 11:42:41 INFO  com.omrbranch.utility.BaseClass - Config.properties loaded successfully from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\src\test\resources\config\Config.properties
+2025-12-13 11:42:41 INFO  com.omrbranch.runner.TestRunnerClass - Cucumber execution completed. Generating JVM report from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json
+2025-12-13 11:42:41 INFO  com.omrbranch.report.Reporting - Starting JVM Report Generation...
+2025-12-13 11:42:41 INFO  com.omrbranch.report.Reporting - Created report directory: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251213_114241
+2025-12-13 11:42:41 INFO  com.omrbranch.report.Reporting - Generating JVM report for JSON file(s): [C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json]
+2025-12-13 11:42:42 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-13 11:42:42 INFO  com.omrbranch.report.Reporting - JVM Report Generated Successfully!
+2025-12-13 11:42:42 INFO  com.omrbranch.report.Reporting - Location : C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251213_114241
+2025-12-13 11:42:42 INFO  com.omrbranch.report.Reporting - Project  : OMR Branch Hotel Automation
+2025-12-13 11:42:42 INFO  com.omrbranch.report.Reporting - Author   : Sarath_Kumar
+2025-12-13 11:42:42 INFO  com.omrbranch.report.Reporting - Env      : QA
+2025-12-13 11:42:42 INFO  com.omrbranch.report.Reporting - Time     : 20251213_114241
+2025-12-13 11:42:42 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-13 11:42:42 INFO  com.omrbranch.runner.TestRunnerClass - JVM report generated successfully.
+2025-12-13 11:43:52 INFO  com.omrbranch.utility.BaseClass - Config.properties loaded successfully from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\src\test\resources\config\Config.properties
+2025-12-13 11:43:52 INFO  com.omrbranch.runner.TestRunnerClass - Cucumber execution completed. Generating JVM report from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json
+2025-12-13 11:43:52 INFO  com.omrbranch.report.Reporting - Starting JVM Report Generation...
+2025-12-13 11:43:52 INFO  com.omrbranch.report.Reporting - Created report directory: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251213_114352
+2025-12-13 11:43:52 INFO  com.omrbranch.report.Reporting - Generating JVM report for JSON file(s): [C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json]
+2025-12-13 11:43:53 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-13 11:43:53 INFO  com.omrbranch.report.Reporting - JVM Report Generated Successfully!
+2025-12-13 11:43:53 INFO  com.omrbranch.report.Reporting - Location : C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251213_114352
+2025-12-13 11:43:53 INFO  com.omrbranch.report.Reporting - Project  : OMR Branch Hotel Automation
+2025-12-13 11:43:53 INFO  com.omrbranch.report.Reporting - Author   : Sarath_Kumar
+2025-12-13 11:43:53 INFO  com.omrbranch.report.Reporting - Env      : QA
+2025-12-13 11:43:53 INFO  com.omrbranch.report.Reporting - Time     : 20251213_114352
+2025-12-13 11:43:53 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-13 11:43:53 INFO  com.omrbranch.runner.TestRunnerClass - JVM report generated successfully.
+2025-12-13 11:45:56 INFO  com.omrbranch.utility.BaseClass - Config.properties loaded successfully from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\src\test\resources\config\Config.properties
+2025-12-13 11:45:56 INFO  com.omrbranch.runner.TestRunnerClass - Cucumber execution completed. Generating JVM report from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json
+2025-12-13 11:45:56 INFO  com.omrbranch.report.Reporting - Starting JVM Report Generation...
+2025-12-13 11:45:56 INFO  com.omrbranch.report.Reporting - Created report directory: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251213_114556
+2025-12-13 11:45:56 INFO  com.omrbranch.report.Reporting - Generating JVM report for JSON file(s): [C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json]
+2025-12-13 11:45:58 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-13 11:45:58 INFO  com.omrbranch.report.Reporting - JVM Report Generated Successfully!
+2025-12-13 11:45:58 INFO  com.omrbranch.report.Reporting - Location : C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251213_114556
+2025-12-13 11:45:58 INFO  com.omrbranch.report.Reporting - Project  : OMR Branch Hotel Automation
+2025-12-13 11:45:58 INFO  com.omrbranch.report.Reporting - Author   : Sarath_Kumar
+2025-12-13 11:45:58 INFO  com.omrbranch.report.Reporting - Env      : QA
+2025-12-13 11:45:58 INFO  com.omrbranch.report.Reporting - Time     : 20251213_114556
+2025-12-13 11:45:58 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-13 11:45:58 INFO  com.omrbranch.runner.TestRunnerClass - JVM report generated successfully.
+2025-12-16 11:33:31 INFO  com.omrbranch.utility.BaseClass - Config.properties loaded successfully from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\src\test\resources\config\Config.properties
+2025-12-16 11:33:31 INFO  com.omrbranch.runner.TestRunnerClass - Cucumber execution completed. Generating JVM report from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json
+2025-12-16 11:33:31 INFO  com.omrbranch.report.Reporting - Starting JVM Report Generation...
+2025-12-16 11:33:32 INFO  com.omrbranch.report.Reporting - Created report directory: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251216_113331
+2025-12-16 11:33:32 INFO  com.omrbranch.report.Reporting - Generating JVM report for JSON file(s): [C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json]
+2025-12-16 11:33:33 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-16 11:33:33 INFO  com.omrbranch.report.Reporting - JVM Report Generated Successfully!
+2025-12-16 11:33:33 INFO  com.omrbranch.report.Reporting - Location : C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251216_113331
+2025-12-16 11:33:33 INFO  com.omrbranch.report.Reporting - Project  : OMR Branch Hotel Automation
+2025-12-16 11:33:33 INFO  com.omrbranch.report.Reporting - Author   : Sarath_Kumar
+2025-12-16 11:33:33 INFO  com.omrbranch.report.Reporting - Env      : QA
+2025-12-16 11:33:33 INFO  com.omrbranch.report.Reporting - Time     : 20251216_113331
+2025-12-16 11:33:33 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-16 11:33:33 INFO  com.omrbranch.runner.TestRunnerClass - JVM report generated successfully.
+2025-12-16 11:36:24 INFO  com.omrbranch.utility.BaseClass - Config.properties loaded successfully from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\src\test\resources\config\Config.properties
+2025-12-16 11:36:24 INFO  com.omrbranch.runner.TestRunnerClass - Cucumber execution completed. Generating JVM report from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json
+2025-12-16 11:36:24 INFO  com.omrbranch.report.Reporting - Starting JVM Report Generation...
+2025-12-16 11:36:24 INFO  com.omrbranch.report.Reporting - Created report directory: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251216_113624
+2025-12-16 11:36:24 INFO  com.omrbranch.report.Reporting - Generating JVM report for JSON file(s): [C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json]
+2025-12-16 11:36:25 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-16 11:36:25 INFO  com.omrbranch.report.Reporting - JVM Report Generated Successfully!
+2025-12-16 11:36:25 INFO  com.omrbranch.report.Reporting - Location : C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251216_113624
+2025-12-16 11:36:25 INFO  com.omrbranch.report.Reporting - Project  : OMR Branch Hotel Automation
+2025-12-16 11:36:25 INFO  com.omrbranch.report.Reporting - Author   : Sarath_Kumar
+2025-12-16 11:36:25 INFO  com.omrbranch.report.Reporting - Env      : QA
+2025-12-16 11:36:25 INFO  com.omrbranch.report.Reporting - Time     : 20251216_113624
+2025-12-16 11:36:25 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-16 11:36:25 INFO  com.omrbranch.runner.TestRunnerClass - JVM report generated successfully.
+2025-12-16 11:41:02 INFO  com.omrbranch.utility.BaseClass - Config.properties loaded successfully from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\src\test\resources\config\Config.properties
+2025-12-16 11:41:02 INFO  com.omrbranch.runner.TestRunnerClass - Cucumber execution completed. Generating JVM report from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json
+2025-12-16 11:41:02 INFO  com.omrbranch.report.Reporting - Starting JVM Report Generation...
+2025-12-16 11:41:02 INFO  com.omrbranch.report.Reporting - Created report directory: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251216_114102
+2025-12-16 11:41:02 INFO  com.omrbranch.report.Reporting - Generating JVM report for JSON file(s): [C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json]
+2025-12-16 11:41:04 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-16 11:41:04 INFO  com.omrbranch.report.Reporting - JVM Report Generated Successfully!
+2025-12-16 11:41:04 INFO  com.omrbranch.report.Reporting - Location : C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251216_114102
+2025-12-16 11:41:04 INFO  com.omrbranch.report.Reporting - Project  : OMR Branch Hotel Automation
+2025-12-16 11:41:04 INFO  com.omrbranch.report.Reporting - Author   : Sarath_Kumar
+2025-12-16 11:41:04 INFO  com.omrbranch.report.Reporting - Env      : QA
+2025-12-16 11:41:04 INFO  com.omrbranch.report.Reporting - Time     : 20251216_114102
+2025-12-16 11:41:04 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-16 11:41:04 INFO  com.omrbranch.runner.TestRunnerClass - JVM report generated successfully.
+2025-12-16 11:42:02 INFO  com.omrbranch.utility.BaseClass - Config.properties loaded successfully from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\src\test\resources\config\Config.properties
+2025-12-16 11:42:02 INFO  com.omrbranch.runner.TestRunnerClass - Cucumber execution completed. Generating JVM report from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json
+2025-12-16 11:42:02 INFO  com.omrbranch.report.Reporting - Starting JVM Report Generation...
+2025-12-16 11:42:02 INFO  com.omrbranch.report.Reporting - Created report directory: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251216_114202
+2025-12-16 11:42:02 INFO  com.omrbranch.report.Reporting - Generating JVM report for JSON file(s): [C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json]
+2025-12-16 11:42:04 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-16 11:42:04 INFO  com.omrbranch.report.Reporting - JVM Report Generated Successfully!
+2025-12-16 11:42:04 INFO  com.omrbranch.report.Reporting - Location : C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251216_114202
+2025-12-16 11:42:04 INFO  com.omrbranch.report.Reporting - Project  : OMR Branch Hotel Automation
+2025-12-16 11:42:04 INFO  com.omrbranch.report.Reporting - Author   : Sarath_Kumar
+2025-12-16 11:42:04 INFO  com.omrbranch.report.Reporting - Env      : QA
+2025-12-16 11:42:04 INFO  com.omrbranch.report.Reporting - Time     : 20251216_114202
+2025-12-16 11:42:04 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-16 11:42:04 INFO  com.omrbranch.runner.TestRunnerClass - JVM report generated successfully.
+2025-12-16 11:42:28 INFO  com.omrbranch.utility.BaseClass - Config.properties loaded successfully from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\src\test\resources\config\Config.properties
+2025-12-16 11:42:28 INFO  com.omrbranch.runner.TestRunnerClass - Cucumber execution completed. Generating JVM report from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json
+2025-12-16 11:42:28 INFO  com.omrbranch.report.Reporting - Starting JVM Report Generation...
+2025-12-16 11:42:28 INFO  com.omrbranch.report.Reporting - Created report directory: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251216_114228
+2025-12-16 11:42:28 INFO  com.omrbranch.report.Reporting - Generating JVM report for JSON file(s): [C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json]
+2025-12-16 11:42:30 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-16 11:42:30 INFO  com.omrbranch.report.Reporting - JVM Report Generated Successfully!
+2025-12-16 11:42:30 INFO  com.omrbranch.report.Reporting - Location : C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251216_114228
+2025-12-16 11:42:30 INFO  com.omrbranch.report.Reporting - Project  : OMR Branch Hotel Automation
+2025-12-16 11:42:30 INFO  com.omrbranch.report.Reporting - Author   : Sarath_Kumar
+2025-12-16 11:42:30 INFO  com.omrbranch.report.Reporting - Env      : QA
+2025-12-16 11:42:30 INFO  com.omrbranch.report.Reporting - Time     : 20251216_114228
+2025-12-16 11:42:30 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-16 11:42:30 INFO  com.omrbranch.runner.TestRunnerClass - JVM report generated successfully.
+2025-12-17 12:57:14 INFO  com.omrbranch.utility.BaseClass - Config.properties loaded successfully from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\src\test\resources\config\Config.properties
+2025-12-17 12:57:14 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 12:57:14 INFO  com.omrbranch.hooks.HooksClass - Scenario Started : Verify login with valid credentials without Enter Key
+2025-12-17 12:57:14 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 12:57:14 INFO  com.omrbranch.hooks.HooksClass - Launching browser
+2025-12-17 12:57:14 INFO  com.omrbranch.utility.BaseClass - Launching browser: CHROME
+2025-12-17 12:57:20 INFO  com.omrbranch.utility.BaseClass - Browser launched successfully | Browser=CHROME | ImplicitWait=15s
+2025-12-17 12:57:20 INFO  com.omrbranch.hooks.HooksClass - Entering application URL
+2025-12-17 12:57:20 INFO  com.omrbranch.utility.BaseClass - Navigating to URL (QA) : https://www.omrbranch.com/
+2025-12-17 12:57:22 INFO  com.omrbranch.hooks.HooksClass - Scenario Passed : Verify login with valid credentials without Enter Key
+2025-12-17 12:57:22 INFO  com.omrbranch.hooks.HooksClass - Capturing screenshot
+2025-12-17 12:57:22 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 12:57:22 INFO  com.omrbranch.hooks.HooksClass - Scenario Started : Verify login with valid credentials using Enter Key via Robot Class
+2025-12-17 12:57:22 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 12:57:22 INFO  com.omrbranch.hooks.HooksClass - Launching browser
+2025-12-17 12:57:22 INFO  com.omrbranch.utility.BaseClass - Launching browser: CHROME
+2025-12-17 12:57:24 INFO  com.omrbranch.utility.BaseClass - Browser launched successfully | Browser=CHROME | ImplicitWait=15s
+2025-12-17 12:57:24 INFO  com.omrbranch.hooks.HooksClass - Entering application URL
+2025-12-17 12:57:24 INFO  com.omrbranch.utility.BaseClass - Navigating to URL (QA) : https://www.omrbranch.com/
+2025-12-17 12:57:26 INFO  com.omrbranch.hooks.HooksClass - Scenario Passed : Verify login with valid credentials using Enter Key via Robot Class
+2025-12-17 12:57:26 INFO  com.omrbranch.hooks.HooksClass - Capturing screenshot
+2025-12-17 12:57:27 INFO  com.omrbranch.hooks.HooksClass - Closing browser
+2025-12-17 12:57:27 INFO  com.omrbranch.utility.BaseClass - Quitting browser session
+2025-12-17 12:57:28 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 12:57:28 INFO  com.omrbranch.hooks.HooksClass - Scenario Ended : Verify login with valid credentials using Enter Key via Robot Class
+2025-12-17 12:57:28 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 12:57:28 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 12:57:28 INFO  com.omrbranch.hooks.HooksClass - Scenario Started : Verify login with invalid credentials
+2025-12-17 12:57:28 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 12:57:28 INFO  com.omrbranch.hooks.HooksClass - Launching browser
+2025-12-17 12:57:28 INFO  com.omrbranch.utility.BaseClass - Launching browser: CHROME
+2025-12-17 12:57:30 INFO  com.omrbranch.utility.BaseClass - Browser launched successfully | Browser=CHROME | ImplicitWait=15s
+2025-12-17 12:57:30 INFO  com.omrbranch.hooks.HooksClass - Entering application URL
+2025-12-17 12:57:30 INFO  com.omrbranch.utility.BaseClass - Navigating to URL (QA) : https://www.omrbranch.com/
+2025-12-17 12:57:32 INFO  com.omrbranch.hooks.HooksClass - Scenario Passed : Verify login with invalid credentials
+2025-12-17 12:57:32 INFO  com.omrbranch.hooks.HooksClass - Capturing screenshot
+2025-12-17 15:55:55 INFO  com.omrbranch.utility.BaseClass - Config.properties loaded successfully from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\src\test\resources\config\Config.properties
+2025-12-17 15:55:55 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 15:55:55 INFO  com.omrbranch.hooks.HooksClass - Scenario Started : Verify login with valid credentials without Enter Key
+2025-12-17 15:55:55 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 15:55:55 INFO  com.omrbranch.hooks.HooksClass - Launching browser
+2025-12-17 15:55:55 INFO  com.omrbranch.utility.BaseClass - Launching browser: CHROME
+2025-12-17 15:56:01 INFO  com.omrbranch.utility.BaseClass - Browser launched successfully | Browser=CHROME | ImplicitWait=15s
+2025-12-17 15:56:01 INFO  com.omrbranch.hooks.HooksClass - Entering application URL
+2025-12-17 15:56:01 INFO  com.omrbranch.utility.BaseClass - Navigating to URL (QA) : https://www.omrbranch.com/
+2025-12-17 15:56:03 INFO  com.omrbranch.manager.PageObjectManager - Initializing LoginPage...
+2025-12-17 15:56:05 ERROR com.omrbranch.hooks.HooksClass - Scenario Failed : Verify login with valid credentials without Enter Key
+2025-12-17 15:56:05 INFO  com.omrbranch.hooks.HooksClass - Capturing screenshot
+2025-12-17 15:56:06 INFO  com.omrbranch.hooks.HooksClass - Closing browser
+2025-12-17 15:56:06 INFO  com.omrbranch.utility.BaseClass - Quitting browser session
+2025-12-17 15:56:06 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 15:56:06 INFO  com.omrbranch.hooks.HooksClass - Scenario Ended : Verify login with valid credentials without Enter Key
+2025-12-17 15:56:06 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 15:56:06 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 15:56:06 INFO  com.omrbranch.hooks.HooksClass - Scenario Started : Verify login with valid credentials using Enter Key via Robot Class
+2025-12-17 15:56:06 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 15:56:06 INFO  com.omrbranch.hooks.HooksClass - Launching browser
+2025-12-17 15:56:06 INFO  com.omrbranch.utility.BaseClass - Launching browser: CHROME
+2025-12-17 15:56:09 INFO  com.omrbranch.utility.BaseClass - Browser launched successfully | Browser=CHROME | ImplicitWait=15s
+2025-12-17 15:56:09 INFO  com.omrbranch.hooks.HooksClass - Entering application URL
+2025-12-17 15:56:09 INFO  com.omrbranch.utility.BaseClass - Navigating to URL (QA) : https://www.omrbranch.com/
+2025-12-17 15:56:11 INFO  com.omrbranch.manager.PageObjectManager - Initializing ExploreHotelPage...
+2025-12-17 15:56:17 ERROR com.omrbranch.hooks.HooksClass - Scenario Failed : Verify login with valid credentials using Enter Key via Robot Class
+2025-12-17 15:56:17 INFO  com.omrbranch.hooks.HooksClass - Capturing screenshot
+2025-12-17 15:56:17 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 15:56:17 INFO  com.omrbranch.hooks.HooksClass - Scenario Started : Verify login with invalid credentials
+2025-12-17 15:56:17 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 15:56:17 INFO  com.omrbranch.hooks.HooksClass - Launching browser
+2025-12-17 15:56:17 INFO  com.omrbranch.utility.BaseClass - Launching browser: CHROME
+2025-12-17 15:56:20 INFO  com.omrbranch.utility.BaseClass - Browser launched successfully | Browser=CHROME | ImplicitWait=15s
+2025-12-17 15:56:20 INFO  com.omrbranch.hooks.HooksClass - Entering application URL
+2025-12-17 15:56:20 INFO  com.omrbranch.utility.BaseClass - Navigating to URL (QA) : https://www.omrbranch.com/
+2025-12-17 15:56:22 INFO  com.omrbranch.manager.PageObjectManager - Initializing LoginPage...
+2025-12-17 15:56:23 ERROR com.omrbranch.hooks.HooksClass - Scenario Failed : Verify login with invalid credentials
+2025-12-17 15:56:23 INFO  com.omrbranch.hooks.HooksClass - Capturing screenshot
+2025-12-17 15:56:24 INFO  com.omrbranch.hooks.HooksClass - Closing browser
+2025-12-17 15:56:24 INFO  com.omrbranch.utility.BaseClass - Quitting browser session
+2025-12-17 15:56:24 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 15:56:24 INFO  com.omrbranch.hooks.HooksClass - Scenario Ended : Verify login with invalid credentials
+2025-12-17 15:56:24 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 15:56:52 INFO  com.omrbranch.runner.TestRunnerClass - Cucumber execution completed. Generating JVM report from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json
+2025-12-17 15:56:52 INFO  com.omrbranch.report.Reporting - Starting JVM Report Generation...
+2025-12-17 15:56:52 INFO  com.omrbranch.report.Reporting - Created report directory: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251217_155652
+2025-12-17 15:56:52 INFO  com.omrbranch.report.Reporting - Generating JVM report for JSON file(s): [C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json]
+2025-12-17 15:56:54 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-17 15:56:54 INFO  com.omrbranch.report.Reporting - JVM Report Generated Successfully!
+2025-12-17 15:56:54 INFO  com.omrbranch.report.Reporting - Location : C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251217_155652
+2025-12-17 15:56:54 INFO  com.omrbranch.report.Reporting - Project  : OMR Branch Hotel Automation
+2025-12-17 15:56:54 INFO  com.omrbranch.report.Reporting - Author   : Sarath_Kumar
+2025-12-17 15:56:54 INFO  com.omrbranch.report.Reporting - Env      : QA
+2025-12-17 15:56:54 INFO  com.omrbranch.report.Reporting - Time     : 20251217_155652
+2025-12-17 15:56:54 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-17 15:56:54 INFO  com.omrbranch.runner.TestRunnerClass - JVM report generated successfully.
+2025-12-17 15:57:53 INFO  com.omrbranch.utility.BaseClass - Config.properties loaded successfully from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\src\test\resources\config\Config.properties
+2025-12-17 15:57:53 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 15:57:53 INFO  com.omrbranch.hooks.HooksClass - Scenario Started : Verify login with valid credentials without Enter Key
+2025-12-17 15:57:53 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 15:57:53 INFO  com.omrbranch.hooks.HooksClass - Launching browser
+2025-12-17 15:57:53 INFO  com.omrbranch.utility.BaseClass - Launching browser: CHROME
+2025-12-17 15:58:00 INFO  com.omrbranch.utility.BaseClass - Browser launched successfully | Browser=CHROME | ImplicitWait=15s
+2025-12-17 15:58:00 INFO  com.omrbranch.hooks.HooksClass - Entering application URL
+2025-12-17 15:58:00 INFO  com.omrbranch.utility.BaseClass - Navigating to URL (QA) : https://www.omrbranch.com/
+2025-12-17 15:58:07 INFO  com.omrbranch.manager.PageObjectManager - Initializing LoginPage...
+2025-12-17 15:58:08 ERROR com.omrbranch.hooks.HooksClass - Scenario Failed : Verify login with valid credentials without Enter Key
+2025-12-17 15:58:08 INFO  com.omrbranch.hooks.HooksClass - Capturing screenshot
+2025-12-17 15:58:09 INFO  com.omrbranch.hooks.HooksClass - Closing browser
+2025-12-17 15:58:09 INFO  com.omrbranch.utility.BaseClass - Quitting browser session
+2025-12-17 15:58:09 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 15:58:09 INFO  com.omrbranch.hooks.HooksClass - Scenario Ended : Verify login with valid credentials without Enter Key
+2025-12-17 15:58:09 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 15:58:21 INFO  com.omrbranch.runner.TestRunnerClass - Cucumber execution completed. Generating JVM report from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json
+2025-12-17 15:58:21 INFO  com.omrbranch.report.Reporting - Starting JVM Report Generation...
+2025-12-17 15:58:21 INFO  com.omrbranch.report.Reporting - Created report directory: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251217_155821
+2025-12-17 15:58:21 INFO  com.omrbranch.report.Reporting - Generating JVM report for JSON file(s): [C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json]
+2025-12-17 15:58:24 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-17 15:58:24 INFO  com.omrbranch.report.Reporting - JVM Report Generated Successfully!
+2025-12-17 15:58:24 INFO  com.omrbranch.report.Reporting - Location : C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251217_155821
+2025-12-17 15:58:24 INFO  com.omrbranch.report.Reporting - Project  : OMR Branch Hotel Automation
+2025-12-17 15:58:24 INFO  com.omrbranch.report.Reporting - Author   : Sarath_Kumar
+2025-12-17 15:58:24 INFO  com.omrbranch.report.Reporting - Env      : QA
+2025-12-17 15:58:24 INFO  com.omrbranch.report.Reporting - Time     : 20251217_155821
+2025-12-17 15:58:24 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-17 15:58:24 INFO  com.omrbranch.runner.TestRunnerClass - JVM report generated successfully.
+2025-12-17 16:00:40 INFO  com.omrbranch.utility.BaseClass - Config.properties loaded successfully from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\src\test\resources\config\Config.properties
+2025-12-17 16:00:40 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 16:00:40 INFO  com.omrbranch.hooks.HooksClass - Scenario Started : Verify login with valid credentials without Enter Key
+2025-12-17 16:00:40 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 16:00:40 INFO  com.omrbranch.hooks.HooksClass - Launching browser
+2025-12-17 16:00:40 INFO  com.omrbranch.utility.BaseClass - Launching browser: CHROME
+2025-12-17 16:00:43 INFO  com.omrbranch.utility.BaseClass - Browser launched successfully | Browser=CHROME | ImplicitWait=15s
+2025-12-17 16:00:43 INFO  com.omrbranch.hooks.HooksClass - Entering application URL
+2025-12-17 16:00:43 INFO  com.omrbranch.utility.BaseClass - Navigating to URL (QA) : https://www.omrbranch.com/
+2025-12-17 16:00:46 INFO  com.omrbranch.manager.PageObjectManager - Initializing LoginPage...
+2025-12-17 16:00:48 INFO  com.omrbranch.manager.PageObjectManager - Initializing ExploreHotelPage...
+2025-12-17 16:00:50 ERROR com.omrbranch.hooks.HooksClass - Scenario Failed : Verify login with valid credentials without Enter Key
+2025-12-17 16:00:50 INFO  com.omrbranch.hooks.HooksClass - Capturing screenshot
+2025-12-17 16:00:51 INFO  com.omrbranch.hooks.HooksClass - Closing browser
+2025-12-17 16:00:51 INFO  com.omrbranch.utility.BaseClass - Quitting browser session
+2025-12-17 16:00:51 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 16:00:51 INFO  com.omrbranch.hooks.HooksClass - Scenario Ended : Verify login with valid credentials without Enter Key
+2025-12-17 16:00:51 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 16:00:56 INFO  com.omrbranch.runner.TestRunnerClass - Cucumber execution completed. Generating JVM report from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json
+2025-12-17 16:00:56 INFO  com.omrbranch.report.Reporting - Starting JVM Report Generation...
+2025-12-17 16:00:56 INFO  com.omrbranch.report.Reporting - Created report directory: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251217_160056
+2025-12-17 16:00:56 INFO  com.omrbranch.report.Reporting - Generating JVM report for JSON file(s): [C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json]
+2025-12-17 16:00:58 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-17 16:00:58 INFO  com.omrbranch.report.Reporting - JVM Report Generated Successfully!
+2025-12-17 16:00:58 INFO  com.omrbranch.report.Reporting - Location : C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251217_160056
+2025-12-17 16:00:58 INFO  com.omrbranch.report.Reporting - Project  : OMR Branch Hotel Automation
+2025-12-17 16:00:58 INFO  com.omrbranch.report.Reporting - Author   : Sarath_Kumar
+2025-12-17 16:00:58 INFO  com.omrbranch.report.Reporting - Env      : QA
+2025-12-17 16:00:58 INFO  com.omrbranch.report.Reporting - Time     : 20251217_160056
+2025-12-17 16:00:58 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-17 16:00:58 INFO  com.omrbranch.runner.TestRunnerClass - JVM report generated successfully.
+2025-12-17 16:02:48 INFO  com.omrbranch.utility.BaseClass - Config.properties loaded successfully from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\src\test\resources\config\Config.properties
+2025-12-17 16:02:48 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 16:02:48 INFO  com.omrbranch.hooks.HooksClass - Scenario Started : Verify login with valid credentials without Enter Key
+2025-12-17 16:02:48 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 16:02:48 INFO  com.omrbranch.hooks.HooksClass - Launching browser
+2025-12-17 16:02:48 INFO  com.omrbranch.utility.BaseClass - Launching browser: CHROME
+2025-12-17 16:02:53 INFO  com.omrbranch.utility.BaseClass - Browser launched successfully | Browser=CHROME | ImplicitWait=15s
+2025-12-17 16:02:53 INFO  com.omrbranch.hooks.HooksClass - Entering application URL
+2025-12-17 16:02:53 INFO  com.omrbranch.utility.BaseClass - Navigating to URL (QA) : https://www.omrbranch.com/
+2025-12-17 16:02:55 INFO  com.omrbranch.manager.PageObjectManager - Initializing LoginPage...
+2025-12-17 16:02:57 INFO  com.omrbranch.manager.PageObjectManager - Initializing ExploreHotelPage...
+2025-12-17 16:03:00 ERROR com.omrbranch.hooks.HooksClass - Scenario Failed : Verify login with valid credentials without Enter Key
+2025-12-17 16:03:00 INFO  com.omrbranch.hooks.HooksClass - Capturing screenshot
+2025-12-17 16:03:00 INFO  com.omrbranch.hooks.HooksClass - Closing browser
+2025-12-17 16:03:00 INFO  com.omrbranch.utility.BaseClass - Quitting browser session
+2025-12-17 16:03:00 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 16:03:00 INFO  com.omrbranch.hooks.HooksClass - Scenario Ended : Verify login with valid credentials without Enter Key
+2025-12-17 16:03:00 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 16:03:05 INFO  com.omrbranch.runner.TestRunnerClass - Cucumber execution completed. Generating JVM report from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json
+2025-12-17 16:03:05 INFO  com.omrbranch.report.Reporting - Starting JVM Report Generation...
+2025-12-17 16:03:05 INFO  com.omrbranch.report.Reporting - Created report directory: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251217_160305
+2025-12-17 16:03:05 INFO  com.omrbranch.report.Reporting - Generating JVM report for JSON file(s): [C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json]
+2025-12-17 16:03:06 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-17 16:03:06 INFO  com.omrbranch.report.Reporting - JVM Report Generated Successfully!
+2025-12-17 16:03:06 INFO  com.omrbranch.report.Reporting - Location : C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251217_160305
+2025-12-17 16:03:06 INFO  com.omrbranch.report.Reporting - Project  : OMR Branch Hotel Automation
+2025-12-17 16:03:06 INFO  com.omrbranch.report.Reporting - Author   : Sarath_Kumar
+2025-12-17 16:03:06 INFO  com.omrbranch.report.Reporting - Env      : QA
+2025-12-17 16:03:06 INFO  com.omrbranch.report.Reporting - Time     : 20251217_160305
+2025-12-17 16:03:06 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-17 16:03:06 INFO  com.omrbranch.runner.TestRunnerClass - JVM report generated successfully.
+2025-12-17 16:05:46 INFO  com.omrbranch.utility.BaseClass - Config.properties loaded successfully from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\src\test\resources\config\Config.properties
+2025-12-17 16:05:46 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 16:05:46 INFO  com.omrbranch.hooks.HooksClass - Scenario Started : Verify login with valid credentials without Enter Key
+2025-12-17 16:05:46 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 16:05:46 INFO  com.omrbranch.hooks.HooksClass - Launching browser
+2025-12-17 16:05:46 INFO  com.omrbranch.utility.BaseClass - Launching browser: CHROME
+2025-12-17 16:05:51 INFO  com.omrbranch.utility.BaseClass - Browser launched successfully | Browser=CHROME | ImplicitWait=15s
+2025-12-17 16:05:51 INFO  com.omrbranch.hooks.HooksClass - Entering application URL
+2025-12-17 16:05:51 INFO  com.omrbranch.utility.BaseClass - Navigating to URL (QA) : https://www.omrbranch.com/
+2025-12-17 16:05:54 INFO  com.omrbranch.manager.PageObjectManager - Initializing LoginPage...
+2025-12-17 16:05:57 INFO  com.omrbranch.manager.PageObjectManager - Initializing ExploreHotelPage...
+2025-12-17 16:05:59 ERROR com.omrbranch.hooks.HooksClass - Scenario Failed : Verify login with valid credentials without Enter Key
+2025-12-17 16:05:59 INFO  com.omrbranch.hooks.HooksClass - Capturing screenshot
+2025-12-17 16:06:00 INFO  com.omrbranch.hooks.HooksClass - Closing browser
+2025-12-17 16:06:00 INFO  com.omrbranch.utility.BaseClass - Quitting browser session
+2025-12-17 16:06:00 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 16:06:00 INFO  com.omrbranch.hooks.HooksClass - Scenario Ended : Verify login with valid credentials without Enter Key
+2025-12-17 16:06:00 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 16:06:05 INFO  com.omrbranch.runner.TestRunnerClass - Cucumber execution completed. Generating JVM report from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json
+2025-12-17 16:06:05 INFO  com.omrbranch.report.Reporting - Starting JVM Report Generation...
+2025-12-17 16:06:05 INFO  com.omrbranch.report.Reporting - Created report directory: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251217_160605
+2025-12-17 16:06:05 INFO  com.omrbranch.report.Reporting - Generating JVM report for JSON file(s): [C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json]
+2025-12-17 16:06:07 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-17 16:06:07 INFO  com.omrbranch.report.Reporting - JVM Report Generated Successfully!
+2025-12-17 16:06:07 INFO  com.omrbranch.report.Reporting - Location : C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251217_160605
+2025-12-17 16:06:07 INFO  com.omrbranch.report.Reporting - Project  : OMR Branch Hotel Automation
+2025-12-17 16:06:07 INFO  com.omrbranch.report.Reporting - Author   : Sarath_Kumar
+2025-12-17 16:06:07 INFO  com.omrbranch.report.Reporting - Env      : QA
+2025-12-17 16:06:07 INFO  com.omrbranch.report.Reporting - Time     : 20251217_160605
+2025-12-17 16:06:07 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-17 16:06:07 INFO  com.omrbranch.runner.TestRunnerClass - JVM report generated successfully.
+2025-12-17 16:08:01 INFO  com.omrbranch.utility.BaseClass - Config.properties loaded successfully from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\src\test\resources\config\Config.properties
+2025-12-17 16:08:01 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 16:08:01 INFO  com.omrbranch.hooks.HooksClass - Scenario Started : Verify login with valid credentials without Enter Key
+2025-12-17 16:08:01 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 16:08:01 INFO  com.omrbranch.hooks.HooksClass - Launching browser
+2025-12-17 16:08:01 INFO  com.omrbranch.utility.BaseClass - Launching browser: CHROME
+2025-12-17 16:08:09 INFO  com.omrbranch.utility.BaseClass - Browser launched successfully | Browser=CHROME | ImplicitWait=15s
+2025-12-17 16:08:09 INFO  com.omrbranch.hooks.HooksClass - Entering application URL
+2025-12-17 16:08:09 INFO  com.omrbranch.utility.BaseClass - Navigating to URL (QA) : https://www.omrbranch.com/
+2025-12-17 16:08:13 INFO  com.omrbranch.manager.PageObjectManager - Initializing LoginPage...
+2025-12-17 16:08:14 INFO  com.omrbranch.manager.PageObjectManager - Initializing ExploreHotelPage...
+2025-12-17 16:08:17 ERROR com.omrbranch.hooks.HooksClass - Scenario Failed : Verify login with valid credentials without Enter Key
+2025-12-17 16:08:17 INFO  com.omrbranch.hooks.HooksClass - Capturing screenshot
+2025-12-17 16:08:18 INFO  com.omrbranch.hooks.HooksClass - Closing browser
+2025-12-17 16:08:18 INFO  com.omrbranch.utility.BaseClass - Quitting browser session
+2025-12-17 16:08:18 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 16:08:18 INFO  com.omrbranch.hooks.HooksClass - Scenario Ended : Verify login with valid credentials without Enter Key
+2025-12-17 16:08:18 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 16:08:21 INFO  com.omrbranch.runner.TestRunnerClass - Cucumber execution completed. Generating JVM report from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json
+2025-12-17 16:08:22 INFO  com.omrbranch.report.Reporting - Starting JVM Report Generation...
+2025-12-17 16:08:22 INFO  com.omrbranch.report.Reporting - Created report directory: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251217_160822
+2025-12-17 16:08:22 INFO  com.omrbranch.report.Reporting - Generating JVM report for JSON file(s): [C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json]
+2025-12-17 16:08:23 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-17 16:08:23 INFO  com.omrbranch.report.Reporting - JVM Report Generated Successfully!
+2025-12-17 16:08:23 INFO  com.omrbranch.report.Reporting - Location : C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251217_160822
+2025-12-17 16:08:23 INFO  com.omrbranch.report.Reporting - Project  : OMR Branch Hotel Automation
+2025-12-17 16:08:23 INFO  com.omrbranch.report.Reporting - Author   : Sarath_Kumar
+2025-12-17 16:08:23 INFO  com.omrbranch.report.Reporting - Env      : QA
+2025-12-17 16:08:23 INFO  com.omrbranch.report.Reporting - Time     : 20251217_160822
+2025-12-17 16:08:23 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-17 16:08:23 INFO  com.omrbranch.runner.TestRunnerClass - JVM report generated successfully.
+2025-12-17 16:11:21 INFO  com.omrbranch.utility.BaseClass - Config.properties loaded successfully from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\src\test\resources\config\Config.properties
+2025-12-17 16:11:21 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 16:11:21 INFO  com.omrbranch.hooks.HooksClass - Scenario Started : Verify login with valid credentials without Enter Key
+2025-12-17 16:11:21 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 16:11:21 INFO  com.omrbranch.hooks.HooksClass - Launching browser
+2025-12-17 16:11:21 INFO  com.omrbranch.utility.BaseClass - Launching browser: CHROME
+2025-12-17 16:11:25 INFO  com.omrbranch.utility.BaseClass - Browser launched successfully | Browser=CHROME | ImplicitWait=15s
+2025-12-17 16:11:25 INFO  com.omrbranch.hooks.HooksClass - Entering application URL
+2025-12-17 16:11:25 INFO  com.omrbranch.utility.BaseClass - Navigating to URL (QA) : https://www.omrbranch.com/
+2025-12-17 16:11:28 INFO  com.omrbranch.manager.PageObjectManager - Initializing LoginPage...
+2025-12-17 16:11:29 INFO  com.omrbranch.manager.PageObjectManager - Initializing ExploreHotelPage...
+2025-12-17 16:11:32 ERROR com.omrbranch.hooks.HooksClass - Scenario Failed : Verify login with valid credentials without Enter Key
+2025-12-17 16:11:32 INFO  com.omrbranch.hooks.HooksClass - Capturing screenshot
+2025-12-17 16:11:32 INFO  com.omrbranch.hooks.HooksClass - Closing browser
+2025-12-17 16:11:32 INFO  com.omrbranch.utility.BaseClass - Quitting browser session
+2025-12-17 16:11:32 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 16:11:32 INFO  com.omrbranch.hooks.HooksClass - Scenario Ended : Verify login with valid credentials without Enter Key
+2025-12-17 16:11:32 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 16:11:35 INFO  com.omrbranch.runner.TestRunnerClass - Cucumber execution completed. Generating JVM report from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json
+2025-12-17 16:11:35 INFO  com.omrbranch.report.Reporting - Starting JVM Report Generation...
+2025-12-17 16:11:35 INFO  com.omrbranch.report.Reporting - Created report directory: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251217_161135
+2025-12-17 16:11:35 INFO  com.omrbranch.report.Reporting - Generating JVM report for JSON file(s): [C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json]
+2025-12-17 16:11:37 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-17 16:11:37 INFO  com.omrbranch.report.Reporting - JVM Report Generated Successfully!
+2025-12-17 16:11:37 INFO  com.omrbranch.report.Reporting - Location : C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251217_161135
+2025-12-17 16:11:37 INFO  com.omrbranch.report.Reporting - Project  : OMR Branch Hotel Automation
+2025-12-17 16:11:37 INFO  com.omrbranch.report.Reporting - Author   : Sarath_Kumar
+2025-12-17 16:11:37 INFO  com.omrbranch.report.Reporting - Env      : QA
+2025-12-17 16:11:37 INFO  com.omrbranch.report.Reporting - Time     : 20251217_161135
+2025-12-17 16:11:37 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-17 16:11:37 INFO  com.omrbranch.runner.TestRunnerClass - JVM report generated successfully.
+2025-12-17 16:14:28 INFO  com.omrbranch.utility.BaseClass - Config.properties loaded successfully from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\src\test\resources\config\Config.properties
+2025-12-17 16:14:28 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 16:14:28 INFO  com.omrbranch.hooks.HooksClass - Scenario Started : Verify login with valid credentials without Enter Key
+2025-12-17 16:14:28 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 16:14:28 INFO  com.omrbranch.hooks.HooksClass - Launching browser
+2025-12-17 16:14:28 INFO  com.omrbranch.utility.BaseClass - Launching browser: CHROME
+2025-12-17 16:14:32 INFO  com.omrbranch.utility.BaseClass - Browser launched successfully | Browser=CHROME | ImplicitWait=15s
+2025-12-17 16:14:32 INFO  com.omrbranch.hooks.HooksClass - Entering application URL
+2025-12-17 16:14:32 INFO  com.omrbranch.utility.BaseClass - Navigating to URL (QA) : https://www.omrbranch.com/
+2025-12-17 16:14:35 INFO  com.omrbranch.manager.PageObjectManager - Initializing LoginPage...
+2025-12-17 16:14:37 INFO  com.omrbranch.manager.PageObjectManager - Initializing ExploreHotelPage...
+2025-12-17 16:14:39 ERROR com.omrbranch.hooks.HooksClass - Scenario Failed : Verify login with valid credentials without Enter Key
+2025-12-17 16:14:39 INFO  com.omrbranch.hooks.HooksClass - Capturing screenshot
+2025-12-17 16:14:39 INFO  com.omrbranch.hooks.HooksClass - Closing browser
+2025-12-17 16:14:39 INFO  com.omrbranch.utility.BaseClass - Quitting browser session
+2025-12-17 16:14:40 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 16:14:40 INFO  com.omrbranch.hooks.HooksClass - Scenario Ended : Verify login with valid credentials without Enter Key
+2025-12-17 16:14:40 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 16:14:44 INFO  com.omrbranch.runner.TestRunnerClass - Cucumber execution completed. Generating JVM report from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json
+2025-12-17 16:14:44 INFO  com.omrbranch.report.Reporting - Starting JVM Report Generation...
+2025-12-17 16:14:44 INFO  com.omrbranch.report.Reporting - Created report directory: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251217_161444
+2025-12-17 16:14:44 INFO  com.omrbranch.report.Reporting - Generating JVM report for JSON file(s): [C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json]
+2025-12-17 16:14:45 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-17 16:14:45 INFO  com.omrbranch.report.Reporting - JVM Report Generated Successfully!
+2025-12-17 16:14:45 INFO  com.omrbranch.report.Reporting - Location : C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251217_161444
+2025-12-17 16:14:45 INFO  com.omrbranch.report.Reporting - Project  : OMR Branch Hotel Automation
+2025-12-17 16:14:45 INFO  com.omrbranch.report.Reporting - Author   : Sarath_Kumar
+2025-12-17 16:14:45 INFO  com.omrbranch.report.Reporting - Env      : QA
+2025-12-17 16:14:45 INFO  com.omrbranch.report.Reporting - Time     : 20251217_161444
+2025-12-17 16:14:45 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-17 16:14:45 INFO  com.omrbranch.runner.TestRunnerClass - JVM report generated successfully.
+2025-12-17 16:15:30 INFO  com.omrbranch.utility.BaseClass - Config.properties loaded successfully from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\src\test\resources\config\Config.properties
+2025-12-17 16:15:30 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 16:15:30 INFO  com.omrbranch.hooks.HooksClass - Scenario Started : Verify login with valid credentials without Enter Key
+2025-12-17 16:15:30 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 16:15:30 INFO  com.omrbranch.hooks.HooksClass - Launching browser
+2025-12-17 16:15:30 INFO  com.omrbranch.utility.BaseClass - Launching browser: CHROME
+2025-12-17 16:15:36 INFO  com.omrbranch.utility.BaseClass - Browser launched successfully | Browser=CHROME | ImplicitWait=15s
+2025-12-17 16:15:36 INFO  com.omrbranch.hooks.HooksClass - Entering application URL
+2025-12-17 16:15:36 INFO  com.omrbranch.utility.BaseClass - Navigating to URL (QA) : https://www.omrbranch.com/
+2025-12-17 16:15:37 INFO  com.omrbranch.manager.PageObjectManager - Initializing LoginPage...
+2025-12-17 16:15:39 INFO  com.omrbranch.manager.PageObjectManager - Initializing ExploreHotelPage...
+2025-12-17 16:15:42 ERROR com.omrbranch.hooks.HooksClass - Scenario Failed : Verify login with valid credentials without Enter Key
+2025-12-17 16:15:42 INFO  com.omrbranch.hooks.HooksClass - Capturing screenshot
+2025-12-17 16:15:42 INFO  com.omrbranch.hooks.HooksClass - Closing browser
+2025-12-17 16:15:42 INFO  com.omrbranch.utility.BaseClass - Quitting browser session
+2025-12-17 16:15:42 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 16:15:42 INFO  com.omrbranch.hooks.HooksClass - Scenario Ended : Verify login with valid credentials without Enter Key
+2025-12-17 16:15:42 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 16:15:47 INFO  com.omrbranch.runner.TestRunnerClass - Cucumber execution completed. Generating JVM report from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json
+2025-12-17 16:15:47 INFO  com.omrbranch.report.Reporting - Starting JVM Report Generation...
+2025-12-17 16:15:47 INFO  com.omrbranch.report.Reporting - Created report directory: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251217_161547
+2025-12-17 16:15:47 INFO  com.omrbranch.report.Reporting - Generating JVM report for JSON file(s): [C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json]
+2025-12-17 16:15:49 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-17 16:15:49 INFO  com.omrbranch.report.Reporting - JVM Report Generated Successfully!
+2025-12-17 16:15:49 INFO  com.omrbranch.report.Reporting - Location : C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251217_161547
+2025-12-17 16:15:49 INFO  com.omrbranch.report.Reporting - Project  : OMR Branch Hotel Automation
+2025-12-17 16:15:49 INFO  com.omrbranch.report.Reporting - Author   : Sarath_Kumar
+2025-12-17 16:15:49 INFO  com.omrbranch.report.Reporting - Env      : QA
+2025-12-17 16:15:49 INFO  com.omrbranch.report.Reporting - Time     : 20251217_161547
+2025-12-17 16:15:49 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-17 16:15:49 INFO  com.omrbranch.runner.TestRunnerClass - JVM report generated successfully.
+2025-12-17 16:17:32 INFO  com.omrbranch.utility.BaseClass - Config.properties loaded successfully from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\src\test\resources\config\Config.properties
+2025-12-17 16:17:32 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 16:17:32 INFO  com.omrbranch.hooks.HooksClass - Scenario Started : Verify login with valid credentials without Enter Key
+2025-12-17 16:17:32 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 16:17:32 INFO  com.omrbranch.hooks.HooksClass - Launching browser
+2025-12-17 16:17:32 INFO  com.omrbranch.utility.BaseClass - Launching browser: CHROME
+2025-12-17 16:17:36 INFO  com.omrbranch.utility.BaseClass - Browser launched successfully | Browser=CHROME | ImplicitWait=15s
+2025-12-17 16:17:36 INFO  com.omrbranch.hooks.HooksClass - Entering application URL
+2025-12-17 16:17:36 INFO  com.omrbranch.utility.BaseClass - Navigating to URL (QA) : https://www.omrbranch.com/
+2025-12-17 16:17:39 INFO  com.omrbranch.manager.PageObjectManager - Initializing LoginPage...
+2025-12-17 16:17:40 INFO  com.omrbranch.manager.PageObjectManager - Initializing ExploreHotelPage...
+2025-12-17 16:17:43 INFO  com.omrbranch.hooks.HooksClass - Scenario Passed : Verify login with valid credentials without Enter Key
+2025-12-17 16:17:43 INFO  com.omrbranch.hooks.HooksClass - Capturing screenshot
+2025-12-17 16:17:43 INFO  com.omrbranch.hooks.HooksClass - Closing browser
+2025-12-17 16:17:43 INFO  com.omrbranch.utility.BaseClass - Quitting browser session
+2025-12-17 16:17:44 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 16:17:44 INFO  com.omrbranch.hooks.HooksClass - Scenario Ended : Verify login with valid credentials without Enter Key
+2025-12-17 16:17:44 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 16:17:48 INFO  com.omrbranch.runner.TestRunnerClass - Cucumber execution completed. Generating JVM report from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json
+2025-12-17 16:17:48 INFO  com.omrbranch.report.Reporting - Starting JVM Report Generation...
+2025-12-17 16:17:48 INFO  com.omrbranch.report.Reporting - Created report directory: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251217_161748
+2025-12-17 16:17:48 INFO  com.omrbranch.report.Reporting - Generating JVM report for JSON file(s): [C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json]
+2025-12-17 16:17:50 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-17 16:17:50 INFO  com.omrbranch.report.Reporting - JVM Report Generated Successfully!
+2025-12-17 16:17:50 INFO  com.omrbranch.report.Reporting - Location : C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251217_161748
+2025-12-17 16:17:50 INFO  com.omrbranch.report.Reporting - Project  : OMR Branch Hotel Automation
+2025-12-17 16:17:50 INFO  com.omrbranch.report.Reporting - Author   : Sarath_Kumar
+2025-12-17 16:17:50 INFO  com.omrbranch.report.Reporting - Env      : QA
+2025-12-17 16:17:50 INFO  com.omrbranch.report.Reporting - Time     : 20251217_161748
+2025-12-17 16:17:50 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-17 16:17:50 INFO  com.omrbranch.runner.TestRunnerClass - JVM report generated successfully.
+2025-12-17 16:48:15 INFO  com.omrbranch.utility.BaseClass - Config.properties loaded successfully from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\src\test\resources\config\Config.properties
+2025-12-17 16:48:15 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 16:48:15 INFO  com.omrbranch.hooks.HooksClass - Scenario Started : Verify login with valid credentials without Enter Key
+2025-12-17 16:48:15 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 16:48:15 INFO  com.omrbranch.hooks.HooksClass - Launching browser
+2025-12-17 16:48:15 INFO  com.omrbranch.utility.BaseClass - Launching browser: CHROME
+2025-12-17 16:48:22 INFO  com.omrbranch.utility.BaseClass - Browser launched successfully | Browser=CHROME | ImplicitWait=15s
+2025-12-17 16:48:22 INFO  com.omrbranch.hooks.HooksClass - Entering application URL
+2025-12-17 16:48:22 INFO  com.omrbranch.utility.BaseClass - Navigating to URL (QA) : https://www.omrbranch.com/
+2025-12-17 16:48:26 INFO  com.omrbranch.manager.PageObjectManager - Initializing LoginPage...
+2025-12-17 16:48:28 INFO  com.omrbranch.manager.PageObjectManager - Initializing ExploreHotelPage...
+2025-12-17 16:48:31 INFO  com.omrbranch.hooks.HooksClass - Scenario Passed : Verify login with valid credentials without Enter Key
+2025-12-17 16:48:31 INFO  com.omrbranch.hooks.HooksClass - Capturing screenshot
+2025-12-17 16:48:32 INFO  com.omrbranch.hooks.HooksClass - Closing browser
+2025-12-17 16:48:32 INFO  com.omrbranch.utility.BaseClass - Quitting browser session
+2025-12-17 16:48:33 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 16:48:33 INFO  com.omrbranch.hooks.HooksClass - Scenario Ended : Verify login with valid credentials without Enter Key
+2025-12-17 16:48:33 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 16:48:37 INFO  com.omrbranch.runner.TestRunnerClass - Cucumber execution completed. Generating JVM report from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json
+2025-12-17 16:48:37 INFO  com.omrbranch.report.Reporting - Starting JVM Report Generation...
+2025-12-17 16:48:37 INFO  com.omrbranch.report.Reporting - Created report directory: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251217_164837
+2025-12-17 16:48:37 INFO  com.omrbranch.report.Reporting - Generating JVM report for JSON file(s): [C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json]
+2025-12-17 16:48:40 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-17 16:48:40 INFO  com.omrbranch.report.Reporting - JVM Report Generated Successfully!
+2025-12-17 16:48:40 INFO  com.omrbranch.report.Reporting - Location : C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251217_164837
+2025-12-17 16:48:40 INFO  com.omrbranch.report.Reporting - Project  : OMR Branch Hotel Automation
+2025-12-17 16:48:40 INFO  com.omrbranch.report.Reporting - Author   : Sarath_Kumar
+2025-12-17 16:48:40 INFO  com.omrbranch.report.Reporting - Env      : QA
+2025-12-17 16:48:40 INFO  com.omrbranch.report.Reporting - Time     : 20251217_164837
+2025-12-17 16:48:40 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-17 16:48:40 INFO  com.omrbranch.runner.TestRunnerClass - JVM report generated successfully.
+2025-12-17 17:11:16 INFO  com.omrbranch.utility.BaseClass - Config.properties loaded successfully from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\src\test\resources\config\Config.properties
+2025-12-17 17:11:16 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 17:11:16 INFO  com.omrbranch.hooks.HooksClass - Scenario Started : Verify login with valid credentials using Enter Key via Robot Class
+2025-12-17 17:11:16 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 17:11:16 INFO  com.omrbranch.hooks.HooksClass - Launching browser
+2025-12-17 17:11:16 INFO  com.omrbranch.utility.BaseClass - Launching browser: CHROME
+2025-12-17 17:11:27 INFO  com.omrbranch.utility.BaseClass - Browser launched successfully | Browser=CHROME | ImplicitWait=15s
+2025-12-17 17:11:27 INFO  com.omrbranch.hooks.HooksClass - Entering application URL
+2025-12-17 17:11:27 INFO  com.omrbranch.utility.BaseClass - Navigating to URL (QA) : https://www.omrbranch.com/
+2025-12-17 17:11:29 INFO  com.omrbranch.manager.PageObjectManager - Initializing ExploreHotelPage...
+2025-12-17 17:11:59 ERROR com.omrbranch.hooks.HooksClass - Scenario Failed : Verify login with valid credentials using Enter Key via Robot Class
+2025-12-17 17:11:59 INFO  com.omrbranch.hooks.HooksClass - Capturing screenshot
+2025-12-17 17:12:00 INFO  com.omrbranch.hooks.HooksClass - Closing browser
+2025-12-17 17:12:00 INFO  com.omrbranch.utility.BaseClass - Quitting browser session
+2025-12-17 17:12:00 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 17:12:00 INFO  com.omrbranch.hooks.HooksClass - Scenario Ended : Verify login with valid credentials using Enter Key via Robot Class
+2025-12-17 17:12:00 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 17:12:11 INFO  com.omrbranch.runner.TestRunnerClass - Cucumber execution completed. Generating JVM report from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json
+2025-12-17 17:12:11 INFO  com.omrbranch.report.Reporting - Starting JVM Report Generation...
+2025-12-17 17:12:11 INFO  com.omrbranch.report.Reporting - Created report directory: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251217_171211
+2025-12-17 17:12:11 INFO  com.omrbranch.report.Reporting - Generating JVM report for JSON file(s): [C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json]
+2025-12-17 17:12:12 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-17 17:12:12 INFO  com.omrbranch.report.Reporting - JVM Report Generated Successfully!
+2025-12-17 17:12:12 INFO  com.omrbranch.report.Reporting - Location : C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251217_171211
+2025-12-17 17:12:12 INFO  com.omrbranch.report.Reporting - Project  : OMR Branch Hotel Automation
+2025-12-17 17:12:12 INFO  com.omrbranch.report.Reporting - Author   : Sarath_Kumar
+2025-12-17 17:12:12 INFO  com.omrbranch.report.Reporting - Env      : QA
+2025-12-17 17:12:12 INFO  com.omrbranch.report.Reporting - Time     : 20251217_171211
+2025-12-17 17:12:12 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-17 17:12:12 INFO  com.omrbranch.runner.TestRunnerClass - JVM report generated successfully.
+2025-12-17 17:15:52 INFO  com.omrbranch.utility.BaseClass - Config.properties loaded successfully from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\src\test\resources\config\Config.properties
+2025-12-17 17:15:52 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 17:15:52 INFO  com.omrbranch.hooks.HooksClass - Scenario Started : Verify login with valid credentials using Enter Key via Robot Class
+2025-12-17 17:15:52 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 17:15:52 INFO  com.omrbranch.hooks.HooksClass - Launching browser
+2025-12-17 17:15:52 INFO  com.omrbranch.utility.BaseClass - Launching browser: CHROME
+2025-12-17 17:15:56 INFO  com.omrbranch.utility.BaseClass - Browser launched successfully | Browser=CHROME | ImplicitWait=15s
+2025-12-17 17:15:56 INFO  com.omrbranch.hooks.HooksClass - Entering application URL
+2025-12-17 17:15:56 INFO  com.omrbranch.utility.BaseClass - Navigating to URL (QA) : https://www.omrbranch.com/
+2025-12-17 17:15:57 INFO  com.omrbranch.manager.PageObjectManager - Initializing LoginPage...
+2025-12-17 17:15:59 INFO  com.omrbranch.manager.PageObjectManager - Initializing ExploreHotelPage...
+2025-12-17 17:16:02 ERROR com.omrbranch.hooks.HooksClass - Scenario Failed : Verify login with valid credentials using Enter Key via Robot Class
+2025-12-17 17:16:02 INFO  com.omrbranch.hooks.HooksClass - Capturing screenshot
+2025-12-17 17:16:02 INFO  com.omrbranch.hooks.HooksClass - Closing browser
+2025-12-17 17:16:02 INFO  com.omrbranch.utility.BaseClass - Quitting browser session
+2025-12-17 17:16:02 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 17:16:02 INFO  com.omrbranch.hooks.HooksClass - Scenario Ended : Verify login with valid credentials using Enter Key via Robot Class
+2025-12-17 17:16:02 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 17:16:06 INFO  com.omrbranch.runner.TestRunnerClass - Cucumber execution completed. Generating JVM report from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json
+2025-12-17 17:16:06 INFO  com.omrbranch.report.Reporting - Starting JVM Report Generation...
+2025-12-17 17:16:06 INFO  com.omrbranch.report.Reporting - Created report directory: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251217_171606
+2025-12-17 17:16:06 INFO  com.omrbranch.report.Reporting - Generating JVM report for JSON file(s): [C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json]
+2025-12-17 17:16:08 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-17 17:16:08 INFO  com.omrbranch.report.Reporting - JVM Report Generated Successfully!
+2025-12-17 17:16:08 INFO  com.omrbranch.report.Reporting - Location : C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251217_171606
+2025-12-17 17:16:08 INFO  com.omrbranch.report.Reporting - Project  : OMR Branch Hotel Automation
+2025-12-17 17:16:08 INFO  com.omrbranch.report.Reporting - Author   : Sarath_Kumar
+2025-12-17 17:16:08 INFO  com.omrbranch.report.Reporting - Env      : QA
+2025-12-17 17:16:08 INFO  com.omrbranch.report.Reporting - Time     : 20251217_171606
+2025-12-17 17:16:08 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-17 17:16:08 INFO  com.omrbranch.runner.TestRunnerClass - JVM report generated successfully.
+2025-12-17 17:20:37 INFO  com.omrbranch.utility.BaseClass - Config.properties loaded successfully from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\src\test\resources\config\Config.properties
+2025-12-17 17:20:37 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 17:20:37 INFO  com.omrbranch.hooks.HooksClass - Scenario Started : Verify login with valid credentials using Enter Key via Robot Class
+2025-12-17 17:20:37 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 17:20:37 INFO  com.omrbranch.hooks.HooksClass - Launching browser
+2025-12-17 17:20:37 INFO  com.omrbranch.utility.BaseClass - Launching browser: CHROME
+2025-12-17 17:20:42 INFO  com.omrbranch.utility.BaseClass - Browser launched successfully | Browser=CHROME | ImplicitWait=15s
+2025-12-17 17:20:42 INFO  com.omrbranch.hooks.HooksClass - Entering application URL
+2025-12-17 17:20:42 INFO  com.omrbranch.utility.BaseClass - Navigating to URL (QA) : https://www.omrbranch.com/
+2025-12-17 17:20:42 INFO  com.omrbranch.manager.PageObjectManager - Initializing LoginPage...
+2025-12-17 17:20:45 INFO  com.omrbranch.manager.PageObjectManager - Initializing ExploreHotelPage...
+2025-12-17 17:20:49 INFO  com.omrbranch.hooks.HooksClass - Scenario Passed : Verify login with valid credentials using Enter Key via Robot Class
+2025-12-17 17:20:49 INFO  com.omrbranch.hooks.HooksClass - Capturing screenshot
+2025-12-17 17:20:49 INFO  com.omrbranch.hooks.HooksClass - Closing browser
+2025-12-17 17:20:49 INFO  com.omrbranch.utility.BaseClass - Quitting browser session
+2025-12-17 17:20:49 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 17:20:49 INFO  com.omrbranch.hooks.HooksClass - Scenario Ended : Verify login with valid credentials using Enter Key via Robot Class
+2025-12-17 17:20:49 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-17 17:20:54 INFO  com.omrbranch.runner.TestRunnerClass - Cucumber execution completed. Generating JVM report from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json
+2025-12-17 17:20:54 INFO  com.omrbranch.report.Reporting - Starting JVM Report Generation...
+2025-12-17 17:20:54 INFO  com.omrbranch.report.Reporting - Created report directory: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251217_172054
+2025-12-17 17:20:54 INFO  com.omrbranch.report.Reporting - Generating JVM report for JSON file(s): [C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json]
+2025-12-17 17:20:56 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-17 17:20:56 INFO  com.omrbranch.report.Reporting - JVM Report Generated Successfully!
+2025-12-17 17:20:56 INFO  com.omrbranch.report.Reporting - Location : C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251217_172054
+2025-12-17 17:20:56 INFO  com.omrbranch.report.Reporting - Project  : OMR Branch Hotel Automation
+2025-12-17 17:20:56 INFO  com.omrbranch.report.Reporting - Author   : Sarath_Kumar
+2025-12-17 17:20:56 INFO  com.omrbranch.report.Reporting - Env      : QA
+2025-12-17 17:20:56 INFO  com.omrbranch.report.Reporting - Time     : 20251217_172054
+2025-12-17 17:20:56 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-17 17:20:56 INFO  com.omrbranch.runner.TestRunnerClass - JVM report generated successfully.
+2025-12-18 13:13:31 INFO  com.omrbranch.utility.BaseClass - Config.properties loaded successfully from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\src\test\resources\config\Config.properties
+2025-12-18 13:13:31 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-18 13:13:31 INFO  com.omrbranch.hooks.HooksClass - Scenario Started : Verify login with invalid credentials
+2025-12-18 13:13:31 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-18 13:13:31 INFO  com.omrbranch.hooks.HooksClass - Launching browser
+2025-12-18 13:13:31 INFO  com.omrbranch.utility.BaseClass - Launching browser: CHROME
+2025-12-18 13:13:40 INFO  com.omrbranch.utility.BaseClass - Browser launched successfully | Browser=CHROME | ImplicitWait=15s
+2025-12-18 13:13:40 INFO  com.omrbranch.hooks.HooksClass - Entering application URL
+2025-12-18 13:13:40 INFO  com.omrbranch.utility.BaseClass - Navigating to URL (QA) : https://www.omrbranch.com/
+2025-12-18 13:13:43 INFO  com.omrbranch.manager.PageObjectManager - Initializing LoginPage...
+2025-12-18 13:13:44 INFO  com.omrbranch.manager.PageObjectManager - Initializing ExploreHotelPage...
+2025-12-18 13:14:15 ERROR com.omrbranch.hooks.HooksClass - Scenario Failed : Verify login with invalid credentials
+2025-12-18 13:14:15 INFO  com.omrbranch.hooks.HooksClass - Capturing screenshot
+2025-12-18 13:14:15 INFO  com.omrbranch.hooks.HooksClass - Closing browser
+2025-12-18 13:14:15 INFO  com.omrbranch.utility.BaseClass - Quitting browser session
+2025-12-18 13:14:16 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-18 13:14:16 INFO  com.omrbranch.hooks.HooksClass - Scenario Ended : Verify login with invalid credentials
+2025-12-18 13:14:16 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-18 13:14:28 INFO  com.omrbranch.runner.TestRunnerClass - Cucumber execution completed. Generating JVM report from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json
+2025-12-18 13:14:28 INFO  com.omrbranch.report.Reporting - Starting JVM Report Generation...
+2025-12-18 13:14:28 INFO  com.omrbranch.report.Reporting - Created report directory: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251218_131428
+2025-12-18 13:14:28 INFO  com.omrbranch.report.Reporting - Generating JVM report for JSON file(s): [C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json]
+2025-12-18 13:14:30 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-18 13:14:30 INFO  com.omrbranch.report.Reporting - JVM Report Generated Successfully!
+2025-12-18 13:14:30 INFO  com.omrbranch.report.Reporting - Location : C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251218_131428
+2025-12-18 13:14:30 INFO  com.omrbranch.report.Reporting - Project  : OMR Branch Hotel Automation
+2025-12-18 13:14:30 INFO  com.omrbranch.report.Reporting - Author   : Sarath_Kumar
+2025-12-18 13:14:30 INFO  com.omrbranch.report.Reporting - Env      : QA
+2025-12-18 13:14:30 INFO  com.omrbranch.report.Reporting - Time     : 20251218_131428
+2025-12-18 13:14:30 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-18 13:14:30 INFO  com.omrbranch.runner.TestRunnerClass - JVM report generated successfully.
+2025-12-18 13:15:58 INFO  com.omrbranch.utility.BaseClass - Config.properties loaded successfully from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\src\test\resources\config\Config.properties
+2025-12-18 13:15:58 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-18 13:15:58 INFO  com.omrbranch.hooks.HooksClass - Scenario Started : Verify login with valid credentials without Enter Key
+2025-12-18 13:15:58 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-18 13:15:58 INFO  com.omrbranch.hooks.HooksClass - Launching browser
+2025-12-18 13:15:58 INFO  com.omrbranch.utility.BaseClass - Launching browser: CHROME
+2025-12-18 13:16:03 INFO  com.omrbranch.utility.BaseClass - Browser launched successfully | Browser=CHROME | ImplicitWait=15s
+2025-12-18 13:16:03 INFO  com.omrbranch.hooks.HooksClass - Entering application URL
+2025-12-18 13:16:03 INFO  com.omrbranch.utility.BaseClass - Navigating to URL (QA) : https://www.omrbranch.com/
+2025-12-18 13:16:06 INFO  com.omrbranch.manager.PageObjectManager - Initializing LoginPage...
+2025-12-18 13:16:08 INFO  com.omrbranch.manager.PageObjectManager - Initializing ExploreHotelPage...
+2025-12-18 13:16:11 INFO  com.omrbranch.hooks.HooksClass - Scenario Passed : Verify login with valid credentials without Enter Key
+2025-12-18 13:16:11 INFO  com.omrbranch.hooks.HooksClass - Capturing screenshot
+2025-12-18 13:16:11 INFO  com.omrbranch.hooks.HooksClass - Closing browser
+2025-12-18 13:16:11 INFO  com.omrbranch.utility.BaseClass - Quitting browser session
+2025-12-18 13:16:11 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-18 13:16:11 INFO  com.omrbranch.hooks.HooksClass - Scenario Ended : Verify login with valid credentials without Enter Key
+2025-12-18 13:16:11 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-18 13:16:16 INFO  com.omrbranch.runner.TestRunnerClass - Cucumber execution completed. Generating JVM report from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json
+2025-12-18 13:16:16 INFO  com.omrbranch.report.Reporting - Starting JVM Report Generation...
+2025-12-18 13:16:16 INFO  com.omrbranch.report.Reporting - Created report directory: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251218_131616
+2025-12-18 13:16:16 INFO  com.omrbranch.report.Reporting - Generating JVM report for JSON file(s): [C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json]
+2025-12-18 13:16:18 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-18 13:16:18 INFO  com.omrbranch.report.Reporting - JVM Report Generated Successfully!
+2025-12-18 13:16:18 INFO  com.omrbranch.report.Reporting - Location : C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251218_131616
+2025-12-18 13:16:18 INFO  com.omrbranch.report.Reporting - Project  : OMR Branch Hotel Automation
+2025-12-18 13:16:18 INFO  com.omrbranch.report.Reporting - Author   : Sarath_Kumar
+2025-12-18 13:16:18 INFO  com.omrbranch.report.Reporting - Env      : QA
+2025-12-18 13:16:18 INFO  com.omrbranch.report.Reporting - Time     : 20251218_131616
+2025-12-18 13:16:18 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-18 13:16:18 INFO  com.omrbranch.runner.TestRunnerClass - JVM report generated successfully.
+2025-12-18 13:21:52 INFO  com.omrbranch.utility.BaseClass - Config.properties loaded successfully from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\src\test\resources\config\Config.properties
+2025-12-18 13:21:52 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-18 13:21:52 INFO  com.omrbranch.hooks.HooksClass - Scenario Started : Verify login with valid credentials without Enter Key
+2025-12-18 13:21:52 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-18 13:21:52 INFO  com.omrbranch.hooks.HooksClass - Launching browser
+2025-12-18 13:21:52 INFO  com.omrbranch.utility.BaseClass - Launching browser: CHROME
+2025-12-18 13:21:57 INFO  com.omrbranch.utility.BaseClass - Browser launched successfully | Browser=CHROME | ImplicitWait=15s
+2025-12-18 13:21:57 INFO  com.omrbranch.hooks.HooksClass - Entering application URL
+2025-12-18 13:21:57 INFO  com.omrbranch.utility.BaseClass - Navigating to URL (UAT) : https://uat.omrbranch.com/
+2025-12-18 13:22:00 ERROR com.omrbranch.hooks.HooksClass - Scenario Failed : Verify login with valid credentials without Enter Key
+2025-12-18 13:22:00 INFO  com.omrbranch.hooks.HooksClass - Capturing screenshot
+2025-12-18 13:22:00 INFO  com.omrbranch.hooks.HooksClass - Closing browser
+2025-12-18 13:22:00 INFO  com.omrbranch.utility.BaseClass - Quitting browser session
+2025-12-18 13:22:01 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-18 13:22:01 INFO  com.omrbranch.hooks.HooksClass - Scenario Ended : Verify login with valid credentials without Enter Key
+2025-12-18 13:22:01 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-18 13:22:04 INFO  com.omrbranch.runner.TestRunnerClass - Cucumber execution completed. Generating JVM report from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json
+2025-12-18 13:22:04 INFO  com.omrbranch.report.Reporting - Starting JVM Report Generation...
+2025-12-18 13:22:04 INFO  com.omrbranch.report.Reporting - Created report directory: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251218_132204
+2025-12-18 13:22:04 INFO  com.omrbranch.report.Reporting - Generating JVM report for JSON file(s): [C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json]
+2025-12-18 13:22:06 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-18 13:22:06 INFO  com.omrbranch.report.Reporting - JVM Report Generated Successfully!
+2025-12-18 13:22:06 INFO  com.omrbranch.report.Reporting - Location : C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251218_132204
+2025-12-18 13:22:06 INFO  com.omrbranch.report.Reporting - Project  : OMR Branch Hotel Automation
+2025-12-18 13:22:06 INFO  com.omrbranch.report.Reporting - Author   : Sarath_Kumar
+2025-12-18 13:22:06 INFO  com.omrbranch.report.Reporting - Env      : UAT
+2025-12-18 13:22:06 INFO  com.omrbranch.report.Reporting - Time     : 20251218_132204
+2025-12-18 13:22:06 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-18 13:22:06 INFO  com.omrbranch.runner.TestRunnerClass - JVM report generated successfully.
+2025-12-18 13:30:37 INFO  com.omrbranch.utility.BaseClass - Config.properties loaded successfully from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\src\test\resources\config\Config.properties
+2025-12-18 13:30:37 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-18 13:30:37 INFO  com.omrbranch.hooks.HooksClass - Scenario Started : Verify login with valid credentials without Enter Key
+2025-12-18 13:30:37 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-18 13:30:37 INFO  com.omrbranch.hooks.HooksClass - Launching browser
+2025-12-18 13:30:37 INFO  com.omrbranch.utility.BaseClass - Launching browser: CHROME
+2025-12-18 13:30:42 INFO  com.omrbranch.utility.BaseClass - Browser launched successfully | Browser=CHROME | ImplicitWait=15s
+2025-12-18 13:30:42 INFO  com.omrbranch.hooks.HooksClass - Entering application URL
+2025-12-18 13:30:42 INFO  com.omrbranch.utility.BaseClass - Navigating to URL (QA) : https://www.omrbranch.com/
+2025-12-18 13:30:44 INFO  com.omrbranch.manager.PageObjectManager - Initializing LoginPage...
+2025-12-18 13:30:46 INFO  com.omrbranch.manager.PageObjectManager - Initializing ExploreHotelPage...
+2025-12-18 13:30:49 INFO  com.omrbranch.hooks.HooksClass - Scenario Passed : Verify login with valid credentials without Enter Key
+2025-12-18 13:30:49 INFO  com.omrbranch.hooks.HooksClass - Capturing screenshot
+2025-12-18 13:30:49 INFO  com.omrbranch.hooks.HooksClass - Closing browser
+2025-12-18 13:30:49 INFO  com.omrbranch.utility.BaseClass - Quitting browser session
+2025-12-18 13:30:49 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-18 13:30:49 INFO  com.omrbranch.hooks.HooksClass - Scenario Ended : Verify login with valid credentials without Enter Key
+2025-12-18 13:30:49 INFO  com.omrbranch.hooks.HooksClass - ==============================================
+2025-12-18 13:30:52 INFO  com.omrbranch.runner.TestRunnerClass - Cucumber execution completed. Generating JVM report from: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json
+2025-12-18 13:30:52 INFO  com.omrbranch.report.Reporting - Starting JVM Report Generation...
+2025-12-18 13:30:52 INFO  com.omrbranch.report.Reporting - Created report directory: C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251218_133052
+2025-12-18 13:30:52 INFO  com.omrbranch.report.Reporting - Generating JVM report for JSON file(s): [C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar/target/output.json]
+2025-12-18 13:30:54 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-18 13:30:54 INFO  com.omrbranch.report.Reporting - JVM Report Generated Successfully!
+2025-12-18 13:30:54 INFO  com.omrbranch.report.Reporting - Location : C:\Users\Hi\eclipse-workspace\OmrBranchHotelProject_SarathKumar\target\JVM_Report_20251218_133052
+2025-12-18 13:30:54 INFO  com.omrbranch.report.Reporting - Project  : OMR Branch Hotel Automation
+2025-12-18 13:30:54 INFO  com.omrbranch.report.Reporting - Author   : Sarath_Kumar
+2025-12-18 13:30:54 INFO  com.omrbranch.report.Reporting - Env      : UAT
+2025-12-18 13:30:54 INFO  com.omrbranch.report.Reporting - Time     : 20251218_133052
+2025-12-18 13:30:54 INFO  com.omrbranch.report.Reporting - ------------------------------------------------------------
+2025-12-18 13:30:54 INFO  com.omrbranch.runner.TestRunnerClass - JVM report generated successfully.
